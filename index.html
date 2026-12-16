@@ -7,54 +7,55 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <div class="site-page">
-    <header class="site-header">
-        <a class="brand" href="#home" aria-label="Citra and Co.">
-            <span class="brand-mark">C&amp;</span>
-            <span class="brand-name">CITRA<br><span>&amp; CO.</span></span>
+<body class="m-0 overflow-x-hidden px-[clamp(12px,3vw,40px)] py-[clamp(12px,3vw,40px)] bg-[#e8e7e2] text-[#28231f] font-[Arial,sans-serif] max-[600px]:p-3 max-[360px]:p-2">
+    <div class="site-page w-full min-w-0 min-h-[calc(100vh-80px)] border-4 border-[#e8e7e2] bg-white shadow-[0_12px_35px_rgba(40,35,31,0.1)] max-[600px]:border-[3px]">
+    <header class="site-header flex min-h-[84px] items-center justify-between gap-7 px-8 py-4 pl-[39px] max-[1100px]:gap-4 max-[1100px]:px-5 max-[900px]:flex-wrap max-[900px]:px-6 max-[480px]:gap-4 max-[480px]:px-4 max-[480px]:py-[14px] max-[360px]:pl-3 max-[360px]:pr-3">
+        <a class="brand flex shrink-0 items-center gap-[13px] text-inherit no-underline max-[360px]:gap-2" href="#home" aria-label="Citra and Co.">
+            <span class="brand-mark grid h-[50px] w-[73px] place-items-center bg-[#ff7821] text-lg text-white font-[Georgia,'Times_New_Roman',serif] max-[480px]:h-[42px] max-[480px]:w-14 max-[360px]:w-[50px]">C&amp;</span>
+            <span class="brand-name text-[#28231f] text-[15px] leading-[1.4] tracking-[3px] font-[Georgia,'Times_New_Roman',serif] max-[480px]:text-[13px]">CITRA<br><span class="text-[#ff7821]">&amp; CO.</span></span>
         </a>
 
-        <nav class="primary-navigation" aria-label="Main navigation">
-            <a class="active" href="#home">Home</a>
-            <a href="#shop">Shop</a>
-            <a href="#collections">Collections</a>
-            <a href="#journal">Journal</a>
-            <a href="#studio">Studio</a>
-            <a href="#about">About</a>
-            <a href="mailto:hello@citraandco.com">Contact</a>
+        <nav class="primary-navigation mx-auto flex items-center justify-center gap-[clamp(18px,2.35vw,33px)] max-[1100px]:gap-[clamp(10px,1.4vw,16px)] max-[900px]:order-3 max-[900px]:w-full max-[900px]:justify-start max-[900px]:overflow-x-auto max-[900px]:pb-1" aria-label="Main navigation">
+            <a class="active whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#28231f] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="#home">Home</a>
+            <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="#shop">Shop</a>
+            <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="#collections">Collections</a>
+            <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="#journal">Journal</a>
+            <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="#studio">Studio</a>
+            <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="#about">About</a>
+            <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="mailto:hello@citraandco.com">Contact</a>
         </nav>
 
-        <div class="header-actions">
-            <a id="signin" href="#signin">Sign in</a>
-            <a class="bag-link" id="bag" href="#bag"><span class="bag-indicator"></span>Bag (2)</a>
+        <div class="header-actions flex shrink-0 items-center gap-5 max-[1100px]:gap-3 max-[480px]:order-2 max-[480px]:w-full max-[480px]:justify-end max-[360px]:justify-between">
+            <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" id="signin" href="#signin">Sign in</a>
+            <a class="bag-link inline-flex min-h-9 items-center gap-[10px] rounded-[20px] border border-[#ff7821] px-[13px] text-xs uppercase tracking-[1.8px] text-[#ff7821] no-underline max-[1100px]:gap-[7px] max-[1100px]:px-[10px] max-[480px]:min-h-8 max-[480px]:gap-[6px] max-[480px]:px-[9px] max-[480px]:text-[10px] max-[480px]:tracking-[1px]" id="bag" href="#bag"><span class="bag-indicator h-[14px] w-[14px] rounded-full bg-[#ff7821] max-[480px]:h-[11px] max-[480px]:w-[11px]"></span>Bag (2)</a>
         </div>
     </header>
 
-    <main>
-        <h1 class="page-title" id="home">
+    <main class="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-4">
+        <h1 class="page-title mx-10 mt-[57px] text-[clamp(32px,3.2vw,42px)] font-normal uppercase leading-[1.35] tracking-[2.5px] text-[#28231f] font-[Georgia,'Times_New_Roman',serif] max-[900px]:mx-6 max-[900px]:mt-12 max-[600px]:text-[clamp(28px,9vw,36px)] max-[480px]:mx-4 max-[480px]:mt-10 max-[480px]:tracking-[1.5px] max-[360px]:mx-3 max-[360px]:mt-8 max-[360px]:text-[26px]" id="home">
             Sunlit objects &amp; elements
-            <span>For calm homes</span>
+            <span class="block text-[#ff7821]">For calm homes</span>
         </h1>
 
-        <section class="collection-feature" id="shop" aria-labelledby="collection-title">
-            <div class="collection-copy">
-                <p class="collection-intro" id="about">Handmade ceramics, dried botanicals and warm citrus tones — curated<br>pieces that bring the slow glow of a late afternoon into every room.</p>
-                <p class="season-label" id="journal">New season · Autumn edit 2026</p>
-                <h2 id="collection-title"><span id="collections">Our signature collection</span></h2>
-                <div class="finish-options" aria-label="3 finishes">
-                    <span class="finish-dot"></span>
-                    <span class="finish-dot"></span>
-                    <span class="finish-dot"></span>
-                    <span class="finish-count">3 finishes</span>
+        <section class="collection-feature grid min-h-[442px] grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-9 overflow-hidden bg-[#f0eeea] px-10 pb-[30px] pt-7 max-[900px]:grid-cols-1 max-[600px]:px-4 max-[480px]:pb-7 max-[480px]:pt-6 max-[360px]:px-3" id="shop" aria-labelledby="collection-title">
+            <div class="collection-copy relative z-[1] max-w-[500px]">
+                <p class="collection-intro m-0 text-xs leading-[1.5] text-[#77716d]" id="about">Handmade ceramics, dried botanicals and warm citrus tones — curated<br class="max-[600px]:hidden">pieces that bring the slow glow of a late afternoon into every room.</p>
+                <p class="season-label mt-4 text-[13px] font-bold uppercase tracking-[3px] text-[#ff7821]" id="journal">New season · Autumn edit 2026</p>
+                <h2 class="mt-12 mb-4 text-[22px] font-normal uppercase tracking-[3px] text-[#28231f] font-[Georgia,'Times_New_Roman',serif] max-[480px]:mt-[38px] max-[480px]:text-[20px]" id="collection-title"><span id="collections">Our signature collection</span></h2>
+                <div class="finish-options flex items-center gap-[9px] text-sm text-[#8d8782]" aria-label="3 finishes">
+                    <span class="finish-dot h-[14px] w-[14px] rounded-full bg-[#ff7821]"></span>
+                    <span class="finish-dot h-[14px] w-[14px] rounded-full bg-[#ffa663]"></span>
+                    <span class="finish-dot h-[14px] w-[14px] rounded-full bg-[#f5c2a8]"></span>
+                    <span class="finish-count ml-[9px]">3 finishes</span>
                 </div>
-                <p class="collection-description">Each vessel is thrown by hand in small batches, glazed in soft mineral<br>whites and peach clay. Pair them with seasonal stems for an effortless<br>still life.</p>
-                <a class="shop-button" id="studio" href="#collections">Shop now</a>
+                <p class="collection-description mx-0 mt-5 mb-9 text-xs leading-[1.5] text-[#77716d]">Each vessel is thrown by hand in small batches, glazed in soft mineral<br class="max-[600px]:hidden">whites and peach clay. Pair them with seasonal stems for an effortless<br class="max-[600px]:hidden">still life.</p>
+                <a class="shop-button inline-flex min-h-[46px] min-w-[153px] items-center justify-center bg-[#ff7821] px-[25px] text-[13px] font-bold uppercase tracking-[2px] text-white no-underline" id="studio" href="#collections">Shop now</a>
             </div>
 
-            <div class="collection-art" aria-hidden="true">
+            <div class="collection-art relative" aria-hidden="true">
                 <div class="botanical botanical-large">
                     <span class="stem stem-one"></span>
                     <span class="stem stem-two"></span>
@@ -78,13 +79,13 @@
             </div>
         </section>
 
-        <section class="testimonial-strip" aria-label="Customer testimonial">
-            <div class="community-stats" aria-label="Citra and Co. community">
-                <div class="community-stat">
+        <section class="testimonial-strip -mt-4 grid min-h-[142px] grid-cols-[minmax(320px,34.4%)_minmax(0,1fr)_112px] items-center bg-[#ff8f45] text-white max-[900px]:grid-cols-[minmax(250px,35%)_minmax(0,1fr)_100px] max-[600px]:grid-cols-[minmax(0,1fr)_auto] max-[360px]:grid-cols-1" aria-label="Customer testimonial">
+            <div class="community-stats flex h-full items-center justify-between gap-[30px] bg-[#f5f5f5] px-[clamp(24px,4.5vw,61px)] py-6 max-[900px]:gap-[18px] max-[900px]:p-[22px] max-[600px]:col-span-full max-[600px]:min-h-[110px] max-[600px]:justify-around" aria-label="Citra and Co. community">
+                <div class="community-stat flex flex-col">
                     <strong>12k+</strong>
                     <span>Happy homes</span>
                 </div>
-                <div class="community-stat">
+                <div class="community-stat flex flex-col">
                     <strong>340</strong>
                     <span>Handmade pieces</span>
                 </div>
@@ -102,15 +103,15 @@
             </div>
         </section>
 
-        <section class="ritual-showcase" aria-label="Small rituals and fresh picks">
-            <div class="ritual-citrus-panel" aria-hidden="true">
+        <section class="ritual-showcase mt-[18px] grid min-h-[340px] grid-cols-[32%_36%_32%] max-[900px]:grid-cols-2 max-[600px]:grid-cols-1" aria-label="Small rituals and fresh picks">
+            <div class="ritual-citrus-panel relative overflow-hidden" aria-hidden="true">
                 <span class="citrus-round citrus-round-back"></span>
                 <span class="citrus-round citrus-round-front"></span>
                 <span class="citrus-wedge"></span>
                 <span class="ritual-ceramic"></span>
             </div>
 
-            <div class="ritual-details">
+            <div class="ritual-details flex min-h-[340px] flex-col items-center px-9 pb-6 pt-[34px] text-center">
                 <h2>Small rituals</h2>
                 <p>Tableware, candles and trinket dishes for slow mornings.</p>
                 <div class="ritual-products" aria-label="Cup, dish and candle">
@@ -134,7 +135,7 @@
                 </div>
             </div>
 
-            <div class="fresh-picks-panel">
+            <div class="fresh-picks-panel relative overflow-hidden max-[900px]:col-span-full max-[600px]:col-auto">
                 <h2>Fresh picks</h2>
                 <div class="fresh-orange" aria-hidden="true"></div>
                 <div class="fresh-picks-arrows" aria-hidden="true">
@@ -144,14 +145,14 @@
             </div>
         </section>
 
-        <section class="studio-promises" aria-labelledby="studio-promises-title">
-            <div class="studio-promise-copy">
-                <h2 id="studio-promises-title">Crafted slowly,<br><span>delivered warmly</span></h2>
+        <section class="studio-promises grid grid-cols-[minmax(0,1.55fr)_repeat(3,minmax(0,1fr))] items-center gap-[22px] bg-white px-[clamp(24px,4vw,54px)] py-11 max-[900px]:grid-cols-3 max-[600px]:grid-cols-2 max-[360px]:grid-cols-1" aria-labelledby="studio-promises-title">
+            <div class="studio-promise-copy max-w-[430px] max-[900px]:col-span-full">
+                <h2 id="studio-promises-title">Crafted&nbsp;slowly,&nbsp;<span>delivered</span><br><span>warmly</span></h2>
                 <p>Every order is wrapped in recycled paper and dried orange peel — a small, fragrant hello from our studio.</p>
                 <p class="studio-note"><em>Since 2019 · Kandy</em></p>
             </div>
 
-            <div class="studio-promise-card studio-promise-featured">
+            <div class="studio-promise-card studio-promise-featured flex flex-col items-center justify-center text-center">
                 <span class="studio-promise-label">Free shipping</span>
                 <strong>$0</strong>
                 <span class="studio-promise-detail">orders over $80</span>
@@ -168,8 +169,8 @@
             </div>
         </section>
 
-        <section class="studio-product-feature" aria-labelledby="amber-vase-title">
-            <div class="studio-product-art" aria-hidden="true">
+        <section class="studio-product-feature grid grid-cols-[55%_45%] max-[900px]:grid-cols-1" aria-labelledby="amber-vase-title">
+            <div class="studio-product-art relative overflow-hidden" aria-hidden="true">
                 <div class="product-badges">
                     <span>New</span>
                     <span>$32</span>
@@ -192,7 +193,7 @@
                 </div>
             </div>
 
-            <div class="studio-product-details">
+            <div class="studio-product-details grid min-w-0 grid-cols-[minmax(0,1fr)_56px] items-center gap-4 pl-0 pr-[clamp(18px,3.5vw,48px)] py-[26px] max-[360px]:grid-cols-1">
                 <div class="studio-product-card">
                     <div class="studio-product-heading">
                         <span class="studio-product-label">Studio pick</span>
@@ -218,7 +219,7 @@
             </div>
         </section>
 
-        <section class="journal-look" aria-label="Journal and shop the look">
+        <section class="journal-look grid grid-cols-[36%_36%_28%] max-[900px]:grid-cols-2 max-[600px]:grid-cols-1" aria-label="Journal and shop the look">
             <div class="journal-intro">
                 <h2>Designing for stillness</h2>
                 <p>Our journal explores the small details that make a home feel restful — natural light, honest materials and the colour of ripe fruit.</p>
@@ -240,7 +241,7 @@
                 </ul>
             </article>
 
-            <aside class="shop-look" aria-labelledby="shop-look-title">
+            <aside class="shop-look max-[900px]:col-span-full max-[600px]:col-auto" aria-labelledby="shop-look-title">
                 <h2 id="shop-look-title">Shop the look</h2>
                 <div class="shop-look-card">
                     <div class="shop-look-heading">
@@ -258,7 +259,7 @@
             </aside>
         </section>
 
-        <section class="studio-contact-newsletter" aria-label="Visit our studio and join the Citra Letter">
+        <section class="studio-contact-newsletter grid grid-cols-[46.5%_53.5%] max-[900px]:grid-cols-2 max-[600px]:grid-cols-1" aria-label="Visit our studio and join the Citra Letter">
             <div class="studio-visit">
                 <h2>Visit our studio</h2>
                 <p class="studio-hours">Open Thu – Sun · 10am – 6pm</p>
@@ -266,7 +267,7 @@
                 <button type="button" class="studio-visit-button">Book a visit</button>
             </div>
 
-            <div class="studio-newsletter">
+            <div class="studio-newsletter relative overflow-hidden">
                 <div class="newsletter-copy">
                     <p class="newsletter-eyebrow">The Citra Letter</p>
                     <h2>Seasonal notes, once a month</h2>
@@ -286,10 +287,10 @@
             </div>
         </section>
     </main>
-    <hr>
-    <footer class="site-footer">
+    <hr class="mx-3 my-0 border-0 border-t border-[#e8e7e2]">
+    <footer class="site-footer mt-0 flex min-h-[52px] items-center justify-between gap-5 bg-white px-[clamp(20px,3vw,40px)] py-[14px] text-[11px] uppercase tracking-[2px] text-[#aaa5a1] max-[480px]:flex-col max-[480px]:items-start max-[480px]:gap-3 max-[480px]:text-[10px] max-[480px]:tracking-[1.5px]">
         <p>© 2026 CITRA &amp; CO. — HANDMADE WITH WARMTH</p>
-        <div class="site-footer-links" aria-label="Social and privacy links">
+        <div class="site-footer-links flex gap-[30px] max-[480px]:flex-wrap max-[480px]:gap-5" aria-label="Social and privacy links">
             <span>Instagram</span>
             <span>Pinterest</span>
             <span>Privacy</span>

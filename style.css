@@ -1,241 +1,3 @@
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    padding: clamp(12px, 3vw, 40px);
-    background: #e8e7e2;
-    color: #28231f;
-    font-family: Arial, sans-serif;
-    overflow-x: hidden;
-}
-
-.site-page {
-    min-height: calc(100vh - 80px);
-    width: 100%;
-    min-width: 0;
-    border: 4px solid #e8e7e2;
-    background: #fff;
-    box-shadow: 0 12px 35px rgba(40, 35, 31, 0.1);
-}
-
-main {
-    min-width: 0;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 16px;
-}
-
-.site-header {
-    min-height: 84px;
-    padding: 17px 32px 16px 39px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 28px;
-}
-
-.brand {
-    display: flex;
-    align-items: center;
-    gap: 13px;
-    flex-shrink: 0;
-    color: inherit;
-    text-decoration: none;
-}
-
-.brand-mark {
-    width: 73px;
-    height: 50px;
-    display: grid;
-    place-items: center;
-    background: #ff7821;
-    color: #fff;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 18px;
-}
-
-.brand-name {
-    color: #28231f;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 15px;
-    letter-spacing: 3px;
-    line-height: 1.4;
-}
-
-.brand-name span {
-    color: #ff7821;
-}
-
-.primary-navigation,
-.header-actions {
-    display: flex;
-    align-items: center;
-}
-
-.primary-navigation a,
-.header-actions a,
-.brand,
-.shop-button {
-    text-decoration: none;
-}
-
-.primary-navigation {
-    justify-content: center;
-    gap: clamp(18px, 2.35vw, 33px);
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.primary-navigation a,
-.header-actions > a {
-    color: #77716d;
-    font-size: 12px;
-    letter-spacing: 1.8px;
-    text-decoration: none;
-    text-transform: uppercase;
-    white-space: nowrap;
-}
-
-.primary-navigation a.active {
-    color: #28231f;
-}
-
-.header-actions {
-    gap: 20px;
-    flex-shrink: 0;
-}
-
-.bag-link {
-    min-height: 36px;
-    padding: 0 13px;
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    border: 1px solid #ff7821;
-    border-radius: 20px;
-    color: #ff7821 !important;
-}
-
-.bag-indicator {
-    width: 14px;
-    height: 14px;
-    border-radius: 50%;
-    background: #ff7821;
-}
-
-.page-title {
-    margin: 57px 40px 0;
-    color: #28231f;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(32px, 3.2vw, 42px);
-    font-weight: 400;
-    letter-spacing: 2.5px;
-    line-height: 1.35;
-    text-transform: uppercase;
-}
-
-.page-title span {
-    display: block;
-    color: #ff7821;
-}
-
-.collection-feature {
-    min-height: 442px;
-    margin-top: 0;
-    padding: 28px 40px 30px;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 36px;
-    overflow: hidden;
-    background: #f0eeea;
-}
-
-.collection-copy {
-    position: relative;
-    z-index: 1;
-    max-width: 500px;
-}
-
-.collection-intro,
-.collection-description {
-    color: #77716d;
-    font-size: 16px;
-    line-height: 1.5;
-}
-
-.collection-intro {
-    margin: 0;
-    font-size: 12px;
-}
-
-.season-label {
-    margin: 16px 0 0;
-    color: #ff7821;
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-}
-
-.collection-copy h2 {
-    margin: 48px 0 16px;
-    color: #28231f;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 22px;
-    font-weight: 400;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-}
-
-.finish-options {
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    color: #8d8782;
-    font-size: 14px;
-}
-
-.finish-dot {
-    width: 14px;
-    height: 14px;
-    border-radius: 50%;
-    background: #ff7821;
-}
-
-.finish-dot:nth-child(2) {
-    background: #ffa663;
-}
-
-.finish-dot:nth-child(3) {
-    background: #f5c2a8;
-}
-
-.finish-count {
-    margin-left: 9px;
-}
-
-.collection-description {
-    margin: 20px 0 36px;
-    font-size: 12px;
-}
-
-.shop-button {
-    min-width: 153px;
-    min-height: 46px;
-    padding: 0 25px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background: #ff7821;
-    color: #fff;
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
 .collection-art {
     position: relative;
     min-height: 384px;
@@ -417,29 +179,7 @@ main {
     content: "";
 }
 
-.testimonial-strip {
-    min-height: 142px;
-    margin-top: -16px;
-    display: grid;
-    grid-template-columns: minmax(320px, 34.4%) minmax(0, 1fr) 112px;
-    align-items: center;
-    background: #ff8f45;
-    color: #fff;
-}
-
-.community-stats {
-    height: 100%;
-    padding: 24px clamp(24px, 4.5vw, 61px);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 30px;
-    background: #f5f5f5;
-}
-
 .community-stat {
-    display: flex;
-    flex-direction: column;
     gap: 8px;
     white-space: nowrap;
 }
@@ -519,13 +259,6 @@ main {
 .testimonial-controls button:last-child {
     background: #fff;
     color: #ff7821;
-}
-
-.ritual-showcase {
-    min-height: 340px;
-    margin-top: 18px;
-    display: grid;
-    grid-template-columns: 32% 36% 32%;
 }
 
 .ritual-citrus-panel {
@@ -770,15 +503,6 @@ main {
     content: "\2192";
 }
 
-.studio-promises {
-    padding: 44px clamp(24px, 4vw, 54px);
-    display: grid;
-    grid-template-columns: minmax(0, 1.55fr) repeat(3, minmax(0, 1fr));
-    align-items: center;
-    gap: 22px;
-    background: #fff;
-}
-
 .studio-promise-copy {
     max-width: 430px;
 }
@@ -851,8 +575,6 @@ main {
 
 .studio-product-feature {
     min-height: 460px;
-    display: grid;
-    grid-template-columns: 55% 45%;
     background: #fff;
 }
 
@@ -1028,12 +750,6 @@ main {
 .studio-leaf-vase span:nth-child(3) { transform: translateX(-50%) rotate(45deg); }
 
 .studio-product-details {
-    min-width: 0;
-    padding: 26px clamp(18px, 3.5vw, 48px) 26px 0;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 56px;
-    align-items: center;
-    gap: 16px;
     background: #edf2f2;
 }
 
@@ -1183,37 +899,8 @@ main {
 .vase-swatch-stone { background: #e8e7e2; }
 .vase-swatch-coral { background: #ffcaab; }
 
-@media (min-width: 901px) and (max-width: 1100px) {
-    .site-header {
-        gap: 16px;
-        padding-right: 20px;
-        padding-left: 20px;
-    }
-
-    .primary-navigation {
-        gap: clamp(10px, 1.4vw, 16px);
-    }
-
-    .primary-navigation a,
-    .header-actions > a {
-        font-size: 10px;
-        letter-spacing: 1px;
-    }
-
-    .header-actions {
-        gap: 12px;
-    }
-
-    .bag-link {
-        padding: 0 10px;
-        gap: 7px;
-    }
-}
-
 .journal-look {
     min-height: 292px;
-    display: grid;
-    grid-template-columns: 36% 36% 28%;
 }
 
 .journal-intro {
@@ -1434,8 +1121,6 @@ main {
 
 .studio-contact-newsletter {
     min-height: 272px;
-    display: grid;
-    grid-template-columns: 46.5% 53.5%;
     background: #fff;
 }
 
@@ -1626,31 +1311,8 @@ main {
 }
 
 @media (max-width: 900px) {
-    .site-header {
-        flex-wrap: wrap;
-        padding-right: 24px;
-        padding-left: 24px;
-    }
-
-    .primary-navigation {
-        order: 3;
-        width: 100%;
-        justify-content: flex-start;
-        overflow-x: auto;
-        scrollbar-width: none;
-        padding-bottom: 4px;
-    }
-
     .primary-navigation::-webkit-scrollbar {
         display: none;
-    }
-
-    .page-title {
-        margin: 48px 24px 0;
-    }
-
-    .collection-feature {
-        grid-template-columns: minmax(0, 1fr);
     }
 
     .collection-art {
@@ -1660,13 +1322,7 @@ main {
         justify-self: center;
     }
 
-    .testimonial-strip {
-        grid-template-columns: minmax(250px, 35%) minmax(0, 1fr) 100px;
-    }
-
     .community-stats {
-        padding: 22px;
-        gap: 18px;
     }
 
     .testimonial-quote {
@@ -1674,31 +1330,13 @@ main {
         padding-left: 20px;
     }
 
-    .ritual-showcase {
-        grid-template-columns: 1fr 1fr;
-    }
-
     .ritual-citrus-panel,
     .ritual-details {
         min-height: 300px;
     }
 
-    .fresh-picks-panel {
-        grid-column: 1 / -1;
-        min-height: 300px;
-    }
-
-    .studio-promises {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-
     .studio-promise-copy {
-        grid-column: 1 / -1;
         max-width: 520px;
-    }
-
-    .studio-product-feature {
-        grid-template-columns: 1fr;
     }
 
     .studio-product-art {
@@ -1707,18 +1345,6 @@ main {
 
     .studio-product-details {
         padding: 26px;
-    }
-
-    .journal-look {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .shop-look {
-        grid-column: 1 / -1;
-    }
-
-    .studio-contact-newsletter {
-        grid-template-columns: 1fr 1fr;
     }
 
     .studio-newsletter {
@@ -1743,15 +1369,6 @@ main {
         border-width: 3px;
     }
 
-    .page-title {
-        font-size: clamp(28px, 9vw, 36px);
-    }
-
-    .collection-feature {
-        padding-right: 16px;
-        padding-left: 16px;
-    }
-
     .collection-art {
         min-height: 320px;
         transform: scale(0.9);
@@ -1766,50 +1383,14 @@ main {
         text-align: left;
     }
 
-    .collection-intro br,
-    .collection-description br {
-        display: none;
-    }
-
-    .testimonial-strip {
-        grid-template-columns: minmax(0, 1fr) auto;
-    }
-
-    .community-stats {
-        grid-column: 1 / -1;
-        min-height: 110px;
-        justify-content: space-around;
-    }
-
-    .ritual-showcase {
-        grid-template-columns: minmax(0, 1fr);
-    }
-
     .ritual-citrus-panel,
     .ritual-details,
     .fresh-picks-panel {
         min-height: 300px;
     }
 
-    .fresh-picks-panel {
-        grid-column: auto;
-    }
-
     .ritual-products {
         gap: clamp(12px, 4vw, 28px);
-    }
-
-    .studio-promises {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .journal-look,
-    .studio-contact-newsletter {
-        grid-template-columns: minmax(0, 1fr);
-    }
-
-    .shop-look {
-        grid-column: auto;
     }
 
     .studio-newsletter {
@@ -1822,70 +1403,8 @@ main {
         padding: 12px;
     }
 
-    .site-page {
-        min-height: calc(100vh - 80px);
-    }
-
-    .site-header {
-        gap: 16px;
-        padding: 14px 16px;
-    }
-
-    .brand-mark {
-        width: 56px;
-        height: 42px;
-    }
-
-    .brand-name {
-        font-size: 13px;
-    }
-
-    .header-actions {
-        order: 2;
-        width: 100%;
-        gap: 10px;
-        justify-content: flex-end;
-    }
-
-    .header-actions > a {
-        font-size: 10px;
-        letter-spacing: 1px;
-    }
-
-    .bag-link {
-        min-height: 32px;
-        padding: 0 9px;
-        gap: 6px;
-    }
-
-    .bag-indicator {
-        width: 11px;
-        height: 11px;
-    }
-
-    .page-title {
-        margin: 40px 16px 0;
-        letter-spacing: 1.5px;
-    }
-
-    .collection-feature {
-        margin-top: 0;
-        padding: 24px 16px 28px;
-    }
-
-    .collection-copy h2 {
-        margin-top: 38px;
-        font-size: 20px;
-    }
-
-    .testimonial-strip {
-        grid-template-columns: 1fr auto;
-    }
-
     .community-stats {
-        grid-column: 1 / -1;
         min-height: 110px;
-        justify-content: space-around;
     }
 
     .testimonial-quote {
@@ -1916,18 +1435,10 @@ main {
         height: 30px;
     }
 
-    .ritual-showcase {
-        grid-template-columns: 1fr;
-    }
-
     .ritual-citrus-panel,
     .ritual-details,
     .fresh-picks-panel {
         min-height: 300px;
-    }
-
-    .fresh-picks-panel {
-        grid-column: auto;
     }
 
     .ritual-details {
@@ -1945,13 +1456,8 @@ main {
     }
 
     .studio-promises {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
         padding: 32px 16px;
         gap: 14px;
-    }
-
-    .studio-promise-copy {
-        grid-column: 1 / -1;
     }
 
     .studio-promise-card {
@@ -2011,22 +1517,10 @@ main {
         letter-spacing: 1px;
     }
 
-    .journal-look {
-        grid-template-columns: 1fr;
-    }
-
     .journal-intro,
     .journal-story,
     .shop-look {
         padding: 28px 20px;
-    }
-
-    .shop-look {
-        grid-column: auto;
-    }
-
-    .studio-contact-newsletter {
-        grid-template-columns: 1fr;
     }
 
     .studio-visit {
@@ -2052,44 +1546,13 @@ main {
 }
 
 @media (max-width: 360px) {
-    body {
-        padding: 8px;
-    }
-
-    .site-header {
-        padding-right: 12px;
-        padding-left: 12px;
-    }
-
-    .brand {
-        gap: 8px;
-    }
-
-    .brand-mark {
-        width: 50px;
-    }
-
     .header-actions {
         justify-content: space-between;
-    }
-
-    .page-title {
-        margin: 32px 12px 0;
-        font-size: 26px;
-    }
-
-    .collection-feature {
-        padding-right: 12px;
-        padding-left: 12px;
     }
 
     .collection-art {
         min-height: 290px;
         transform: scale(0.68);
-    }
-
-    .testimonial-strip {
-        grid-template-columns: 1fr;
     }
 
     .testimonial-quote {
@@ -2112,16 +1575,11 @@ main {
         padding-left: 8px;
     }
 
-    .studio-promises {
-        grid-template-columns: 1fr;
-    }
-
     .studio-promise-card {
         min-height: 120px;
     }
 
     .studio-product-details {
-        grid-template-columns: 1fr;
         padding: 12px;
     }
 
@@ -2154,50 +1612,5 @@ main {
 
     .newsletter-signup {
         width: 100%;
-    }
-}
-
-hr {
-    margin: 0 12px;
-    border: 0;
-    border-top: 1px solid #e8e7e2;
-}
-
-.site-footer {
-    min-height: 52px;
-    margin-top: 0;
-    padding: 14px clamp(20px, 3vw, 40px);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-    background: #fff;
-    color: #aaa5a1;
-    font-size: 11px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
-.site-footer p {
-    margin: 0;
-}
-
-.site-footer-links {
-    display: flex;
-    gap: 30px;
-}
-
-@media (max-width: 480px) {
-    .site-footer {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 12px;
-        font-size: 10px;
-        letter-spacing: 1.5px;
-    }
-
-    .site-footer-links {
-        flex-wrap: wrap;
-        gap: 20px;
     }
 }
