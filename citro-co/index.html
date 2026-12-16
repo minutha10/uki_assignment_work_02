@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body class="m-0 overflow-x-hidden px-[clamp(12px,3vw,40px)] py-[clamp(12px,3vw,40px)] bg-[#e8e7e2] text-[#28231f] font-[Arial,sans-serif] max-[600px]:p-3 max-[360px]:p-2">
     <div class="site-page w-full min-w-0 min-h-[calc(100vh-80px)] border-4 border-[#e8e7e2] bg-white shadow-[0_12px_35px_rgba(40,35,31,0.1)] max-[600px]:border-[3px]">
@@ -19,18 +19,18 @@
         </a>
 
         <nav class="primary-navigation mx-auto flex items-center justify-center gap-[clamp(18px,2.35vw,33px)] max-[1100px]:gap-[clamp(10px,1.4vw,16px)] max-[900px]:order-3 max-[900px]:w-full max-[900px]:justify-start max-[900px]:overflow-x-auto max-[900px]:pb-1" aria-label="Main navigation">
-            <a class="active whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#28231f] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="#home">Home</a>
-            <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="#shop">Shop</a>
-            <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="#collections">Collections</a>
-            <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="#journal">Journal</a>
-            <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="#studio">Studio</a>
-            <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="#about">About</a>
+            <a class="active whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#28231f] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="index.html" aria-current="page">Home</a>
+            <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="shop.html">Shop</a>
+            <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="index.html#collections">Collections</a>
+            <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="index.html#journal-story">Journal</a>
+            <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="studio.html">Studio</a>
+            <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="index.html#about">About</a>
             <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="mailto:hello@citraandco.com">Contact</a>
         </nav>
 
         <div class="header-actions flex shrink-0 items-center gap-5 max-[1100px]:gap-3 max-[480px]:order-2 max-[480px]:w-full max-[480px]:justify-end max-[360px]:justify-between">
             <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" id="signin" href="#signin">Sign in</a>
-            <a class="bag-link inline-flex min-h-9 items-center gap-[10px] rounded-[20px] border border-[#ff7821] px-[13px] text-xs uppercase tracking-[1.8px] text-[#ff7821] no-underline max-[1100px]:gap-[7px] max-[1100px]:px-[10px] max-[480px]:min-h-8 max-[480px]:gap-[6px] max-[480px]:px-[9px] max-[480px]:text-[10px] max-[480px]:tracking-[1px]" id="bag" href="#bag"><span class="bag-indicator h-[14px] w-[14px] rounded-full bg-[#ff7821] max-[480px]:h-[11px] max-[480px]:w-[11px]"></span>Bag (2)</a>
+            <a class="bag-link inline-flex min-h-9 items-center gap-[10px] rounded-[20px] border border-[#ff7821] px-[13px] text-xs uppercase tracking-[1.8px] text-[#ff7821] no-underline max-[1100px]:gap-[7px] max-[1100px]:px-[10px] max-[480px]:min-h-8 max-[480px]:gap-[6px] max-[480px]:px-[9px] max-[480px]:text-[10px] max-[480px]:tracking-[1px]" id="bag" href="#bag" aria-label="Shopping bag, 0 items"><span class="bag-indicator h-[14px] w-[14px] rounded-full bg-[#ff7821] max-[480px]:h-[11px] max-[480px]:w-[11px]"></span>Bag (<span data-bag-count>0</span>)</a>
         </div>
     </header>
 
@@ -206,7 +206,7 @@
                     <p class="studio-product-description">Hand-glazed stoneware, 14cm. Perfect for a single stem or dried grass.</p>
                     <div class="studio-product-actions">
                         <button type="button" class="studio-details-button">Details</button>
-                        <button type="button" class="studio-add-button">Add — $48</button>
+                        <button type="button" class="studio-add-button" data-bag-add data-bag-id="amber-bud-vase" data-bag-name="Amber bud vase" data-bag-price="48">Add — $48</button>
                     </div>
                 </div>
                 <div class="vase-swatches" role="list" aria-label="Vase colors">
@@ -297,5 +297,6 @@
         </div>
     </footer>
     </div>
+    <script src="../Java-script/home.js" defer></script>
 </body>
 </html>
