@@ -53,12 +53,14 @@
         toast.setAttribute("aria-live", "polite");
         document.body.appendChild(toast);
 
-        var top = document.createElement("button");
-        top.type = "button";
-        top.className = "back-to-top";
-        top.textContent = "↑";
-        top.setAttribute("aria-label", "Back to top");
-        document.body.appendChild(top);
+        if (!document.body.classList.contains("shop-page")) {
+            var top = document.createElement("button");
+            top.type = "button";
+            top.className = "back-to-top";
+            top.textContent = "↑";
+            top.setAttribute("aria-label", "Back to top");
+            document.body.appendChild(top);
+        }
 
         var menuButton = document.createElement("button");
         menuButton.type = "button";
