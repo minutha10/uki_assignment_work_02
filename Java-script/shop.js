@@ -30,9 +30,7 @@
         var quickQuantity = 1;
 
         function visual(product, small) {
-            return '<span class="product-object ' + product.color + ' ' + (small ? "small" : "") + '">' +
-                (product.categoryKey === "botanicals" ? "<i></i><i></i><i></i>" : "") +
-                "</span>";
+            return '<img class="product-image ' + (small ? "small" : "") + '" src="assets/' + product.id + '.png" alt="' + product.name + '" width="350" height="200" loading="lazy" decoding="async">';
         }
 
         function isWishlisted(id) {
