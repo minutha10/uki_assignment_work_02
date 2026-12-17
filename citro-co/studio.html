@@ -8,74 +8,63 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { citrus:"#ff7821", mist:"#f0eeea", sand:"#f5c2a8", ink:"#28231f" }, fontFamily:{serif:["Cormorant Garamond","Georgia","serif"],sans:["Arial","sans-serif"]} } } };
+    </script>
     <link rel="stylesheet" href="../css/style.css">
 </head>
-<body class="m-0 overflow-x-hidden px-[clamp(12px,3vw,40px)] py-[clamp(12px,3vw,40px)] bg-[#e8e7e2] text-[#28231f] font-[Arial,sans-serif] max-[600px]:p-3 max-[360px]:p-2">
-    <div class="site-page w-full min-w-0 min-h-[calc(100vh-80px)] border-4 border-[#e8e7e2] bg-white shadow-[0_12px_35px_rgba(40,35,31,0.1)] max-[600px]:border-[3px]">
-        <header class="site-header flex min-h-[84px] items-center justify-between gap-7 px-8 py-4 pl-[39px] max-[1100px]:gap-4 max-[1100px]:px-5 max-[900px]:flex-wrap max-[900px]:px-6 max-[480px]:gap-4 max-[480px]:px-4 max-[480px]:py-[14px] max-[360px]:pl-3 max-[360px]:pr-3">
-            <a class="brand flex shrink-0 items-center gap-[13px] text-inherit no-underline max-[360px]:gap-2" href="index.html" aria-label="Citra and Co.">
-                <span class="brand-mark grid h-[50px] w-[73px] place-items-center bg-[#ff7821] text-lg text-white font-[Georgia,'Times_New_Roman',serif] max-[480px]:h-[42px] max-[480px]:w-14 max-[360px]:w-[50px]">C&amp;</span>
-                <span class="brand-name text-[#28231f] text-[15px] leading-[1.4] tracking-[3px] font-[Georgia,'Times_New_Roman',serif] max-[480px]:text-[13px]">CITRA<br><span class="text-[#ff7821]">&amp; CO.</span></span>
-            </a>
-            <nav class="primary-navigation mx-auto flex items-center justify-center gap-[clamp(18px,2.35vw,33px)] max-[1100px]:gap-[clamp(10px,1.4vw,16px)] max-[900px]:order-3 max-[900px]:w-full max-[900px]:justify-start max-[900px]:overflow-x-auto max-[900px]:pb-1" aria-label="Main navigation">
-                <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="index.html">Home</a>
-                <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="shop.html">Shop</a>
-                <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="index.html#collections">Collections</a>
-                <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="index.html#journal-story">Journal</a>
-                <a class="active whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#28231f] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="studio.html" aria-current="page">Studio</a>
-                <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="index.html#about">About</a>
-                <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="mailto:hello@citraandco.com">Contact</a>
+<body class="m-0 overflow-x-hidden px-[clamp(12px,3vw,40px)] py-[clamp(12px,3vw,40px)] bg-[#e8e7e2] text-ink font-sans">
+    <div class="site-page">
+        <header class="site-header">
+            <a class="brand" href="index.html" aria-label="Citra and Co."><span class="brand-mark">C&amp;</span><span class="brand-name">CITRA<br><span>&amp; CO.</span></span></a>
+            <nav class="primary-navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="index.html#collections">Collections</a>
+                <a href="index.html#journal-story">Journal</a><a class="active" href="studio.html" aria-current="page">Studio</a>
+                <a href="index.html#about">About</a>
             </nav>
-            <div class="header-actions flex shrink-0 items-center gap-5 max-[1100px]:gap-3 max-[480px]:order-2 max-[480px]:w-full max-[480px]:justify-end max-[360px]:justify-between">
-                <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="index.html#signin">Sign in</a>
-                <a class="bag-link inline-flex min-h-9 items-center gap-[10px] rounded-[20px] border border-[#ff7821] px-[13px] text-xs uppercase tracking-[1.8px] text-[#ff7821] no-underline max-[1100px]:gap-[7px] max-[1100px]:px-[10px] max-[480px]:min-h-8 max-[480px]:gap-[6px] max-[480px]:px-[9px] max-[480px]:text-[10px] max-[480px]:tracking-[1px]" href="#bag" aria-label="Shopping bag, 0 items">
-                    <span class="bag-indicator h-[14px] w-[14px] rounded-full bg-[#ff7821] max-[480px]:h-[11px] max-[480px]:w-[11px]"></span>Bag (<span data-bag-count>0</span>)
-                </a>
-            </div>
+            <div class="header-actions"><a class="header-signin" href="index.html#signin">Sign in</a><button type="button" class="bag-link" aria-label="Shopping bag, 0 items"><span class="bag-indicator"></span>Bag (<span data-bag-count>0</span>)</button></div>
         </header>
-        <main class="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-4">
-            <h1 class="page-title mx-10 mt-[57px] text-[clamp(32px,3.2vw,42px)] font-normal uppercase leading-[1.35] tracking-[2.5px] text-[#28231f] font-[Georgia,'Times_New_Roman',serif] max-[900px]:mx-6 max-[900px]:mt-12 max-[600px]:text-[clamp(28px,9vw,36px)] max-[480px]:mx-4 max-[480px]:mt-10 max-[480px]:tracking-[1.5px] max-[360px]:mx-3 max-[360px]:mt-8 max-[360px]:text-[26px]" id="home">Our studio<span class="block text-[#ff7821]">Made slowly, with care</span></h1>
-            <section class="grid grid-cols-2 gap-10 bg-[#f0eeea] px-10 py-10 max-[900px]:grid-cols-1 max-[600px]:px-5" aria-labelledby="studio-story-title">
-                <div class="rounded-lg bg-white p-7 shadow-[0_18px_45px_rgba(40,35,31,0.08)] max-[600px]:p-5">
-                    <p class="mb-2 text-[11px] font-bold uppercase tracking-[2px] text-[#ff7821]">Plan your visit</p>
-                    <h2 class="mb-3 font-[Georgia,'Times_New_Roman',serif] text-xl font-normal uppercase tracking-[1px]">Come by the studio</h2>
-                    <p class="mb-6 text-sm leading-relaxed text-[#8d8782]">Send us a visit request and we’ll get back to you to arrange a time.</p>
-                    <form id="visit-request" class="grid gap-4" novalidate>
-                        <label class="grid gap-2 text-xs font-bold uppercase tracking-[1px] text-[#77716d]" for="visitor-name">Your name
-                            <input class="min-h-11 border border-[#dfe3e4] bg-white px-3 text-sm font-normal normal-case tracking-normal text-[#28231f] outline-none focus:border-[#ff7821]" id="visitor-name" name="name" autocomplete="name" required>
-                        </label>
-                        <label class="grid gap-2 text-xs font-bold uppercase tracking-[1px] text-[#77716d]" for="visitor-email">Email address
-                            <input class="min-h-11 border border-[#dfe3e4] bg-white px-3 text-sm font-normal normal-case tracking-normal text-[#28231f] outline-none focus:border-[#ff7821]" id="visitor-email" name="email" type="email" autocomplete="email" required>
-                        </label>
-                        <label class="grid gap-2 text-xs font-bold uppercase tracking-[1px] text-[#77716d]" for="visit-date">Preferred date
-                            <input class="min-h-11 border border-[#dfe3e4] bg-white px-3 text-sm font-normal normal-case tracking-normal text-[#28231f] outline-none focus:border-[#ff7821]" id="visit-date" name="date" type="date" required>
-                        </label>
-                        <button class="mt-2 min-h-11 bg-[#ff7821] px-5 text-xs font-bold uppercase tracking-[2px] text-white" type="submit">Prepare email request</button>
-                    </form>
-                    <p class="mt-4 min-h-5 text-sm text-[#65794b]" id="visit-request-status" role="status" aria-live="polite"></p>
-                </div>
-                <div class="max-w-xl">
-                    <p class="mb-4 text-[12px] font-bold uppercase tracking-[3px] text-[#ff7821]">Since 2019 · Kandy</p>
-                    <h2 class="mb-5 font-[Georgia,'Times_New_Roman',serif] text-2xl font-normal uppercase leading-relaxed tracking-[2px]" id="studio-story-title">A place for making and gathering</h2>
-                    <p class="mb-5 text-[15px] leading-relaxed text-[#77716d]">Citra &amp; Co. is a small ceramics and homewares studio built around thoughtful materials, slow processes and the warm colours of the natural world.</p>
-                    <p class="mb-7 text-[15px] leading-relaxed text-[#77716d]">Visit us to browse handmade pieces, find seconds at studio prices, or spend a quiet afternoon learning the basics of pottery.</p>
-                    <div class="border-l-2 border-[#ff7821] pl-5 text-sm leading-relaxed text-[#8d8782]">
-                        <p class="mb-2"><strong class="text-[#28231f]">Open</strong> Thursday–Sunday, 10am–6pm</p>
-                        <p class="m-0"><strong class="text-[#28231f]">Location</strong> Kandy, Sri Lanka</p>
-                    </div>
-                    <a class="mt-8 inline-flex min-h-[46px] items-center bg-[#ff7821] px-7 text-xs font-bold uppercase tracking-[2px] text-white no-underline" href="shop.html">Explore the shop</a>
+        <main>
+            <section class="studio-hero">
+                <div><p>HOME / STUDIO</p><h1>VISIT OUR STUDIO<br><span>IN THE HILLS OF KANDY</span></h1><h2>Come by for tea, browse seconds at studio prices, or book a private pottery session for two.</h2></div>
+                <aside class="opening-hours"><h2>OPENING HOURS</h2><p data-hours-note>Opens Thursday at 10am</p><dl><dt>Monday</dt><dd>Closed</dd><dt>Tuesday</dt><dd>Closed</dd><dt>Wednesday</dt><dd>Closed</dd><dt>Thursday</dt><dd>10am – 6pm</dd><dt>Friday</dt><dd>10am – 6pm</dd><dt>Saturday</dt><dd>10am – 6pm</dd><dt>Sunday</dt><dd>10am – 6pm</dd></dl><small>12 Peradeniya Road, Kandy · <b>+94 81 234 5678</b></small></aside>
+            </section>
+            <section class="experience-section">
+                <div class="experience-heading"><h2>WAYS TO SPEND THE AFTERNOON</h2><p>CLICK ONE TO START BOOKING</p></div>
+                <div class="experience-grid">
+                    <button type="button" class="experience-card" data-experience="Studio Visit" data-price="45" data-guests="1"><span>DROP IN</span><h3>STUDIO VISIT</h3><p>Tea, a tour of the kiln room and first pick of seconds.</p><b>FREE · 45 MIN</b></button>
+                    <button type="button" class="experience-card" data-experience="Pottery for Two" data-price="90" data-guests="2"><span>MOST LOVED</span><h3>POTTERY FOR TWO</h3><p>Throw your own cups on the wheel. We glaze and post them to you.</p><b>$90 FOR TWO · 2 HRS</b></button>
+                    <button type="button" class="experience-card" data-experience="Styling Session" data-price="35" data-guests="1"><span>ONE TO ONE</span><h3>STYLING SESSION</h3><p>Bring photos of your room and we'll build a still life together.</p><b>$35 · 1 HR</b></button>
                 </div>
             </section>
+            <section class="booking-section" id="booking">
+                <form class="booking-form" id="booking-form" novalidate>
+                    <p class="booking-eyebrow">BOOKINGS</p><h2>RESERVE YOUR VISIT</h2><p class="booking-intro">We’re open Thursday to Sunday. Fields marked * are required.</p>
+                    <div class="form-grid">
+                        <label class="full">FULL NAME *<input id="booking-name" name="name" autocomplete="name"><small data-error="name"></small></label>
+                        <label>EMAIL *<input id="booking-email" name="email" type="email" autocomplete="email"><small data-error="email"></small></label>
+                        <label>PHONE<input id="booking-phone" name="phone" type="tel" placeholder="+94 7X XXX XXXX"><small data-error="phone"></small></label>
+                        <label>EXPERIENCE *<select id="booking-experience" name="experience"><option value="">Choose one...</option><option value="Studio Visit">Studio Visit</option><option value="Pottery for Two">Pottery for Two</option><option value="Styling Session">Styling Session</option></select><small data-error="experience"></small></label>
+                        <label>GUESTS *<input id="booking-guests" name="guests" type="number" min="1" max="6" value="1"><small data-error="guests"></small></label>
+                        <label>DATE *<input id="booking-date" name="date" type="date"><small data-error="date"></small></label>
+                        <label>TIME *<select id="booking-time" name="time"><option value="">Choose a time...</option><option>10:00 AM</option><option>11:30 AM</option><option>1:00 PM</option><option>2:30 PM</option><option>4:00 PM</option></select><small data-error="time"></small></label>
+                        <label class="full">ANYTHING WE SHOULD KNOW?<textarea id="booking-message" name="message" maxlength="300" rows="4"></textarea><div class="message-count"><span data-message-count>0</span> / 300</div><small data-error="message"></small></label>
+                    </div>
+                    <div class="booking-submit"><strong>TOTAL: <span data-booking-total>$0</span></strong><button type="submit">CONFIRM BOOKING</button></div>
+                </form>
+                <aside class="your-bookings"><h2>YOUR BOOKINGS <span data-booking-count>0</span></h2><div data-bookings-list class="bookings-list"></div><div class="booking-sprig" aria-hidden="true"></div></aside>
+            </section>
+            <section class="faq-section"><div><p>GOOD TO KNOW</p><button type="button" data-faq-toggle>OPEN ALL</button></div><div class="faq-list">
+                <article><button type="button"><span>DO I NEED TO BOOK A STUDIO VISIT?</span><i>+</i></button><p>Walk-ins are always welcome, but booking means we can give you a relaxed and personal experience.</p></article>
+                <article><button type="button"><span>WHAT HAPPENS TO THE CUPS I MAKE?</span><i>+</i></button><p>We glaze and fire your pieces, then contact you when they are ready to collect.</p></article>
+                <article><button type="button"><span>CAN I BRING CHILDREN?</span><i>+</i></button><p>Children over six are welcome to studio visits with an accompanying adult.</p></article>
+                <article><button type="button"><span>HOW DO I CANCEL OR CHANGE A BOOKING?</span><i>+</i></button><p>Use the cancel button beside your saved booking or contact the studio.</p></article>
+                <article><button type="button"><span>DO YOU SHIP INTERNATIONALLY?</span><i>+</i></button><p>Yes. Shipping rates and delivery times are confirmed after checkout.</p></article>
+            </div></section>
         </main>
-        <hr class="mx-3 my-0 border-0 border-t border-[#e8e7e2]">
-        <footer class="site-footer mt-0 flex min-h-[52px] items-center justify-between gap-5 bg-white px-[clamp(20px,3vw,40px)] py-[14px] text-[11px] uppercase tracking-[2px] text-[#aaa5a1] max-[480px]:flex-col max-[480px]:items-start max-[480px]:gap-3 max-[480px]:text-[10px] max-[480px]:tracking-[1.5px]">
-            <p>© 2026 CITRA &amp; CO. — HANDMADE WITH WARMTH</p>
-            <div class="site-footer-links flex gap-[30px] max-[480px]:flex-wrap max-[480px]:gap-5" aria-label="Social and privacy links">
-                <span>Instagram</span><span>Pinterest</span><span>Privacy</span>
-            </div>
-        </footer>
+        <footer class="site-footer"><p>© 2026 CITRA &amp; CO. — HANDMADE WITH WARMTH</p><div class="site-footer-links"><span>Shop</span><span>Studio</span><span>Instagram</span><span>Privacy</span></div></footer>
     </div>
-    <script src="../Java-script/home.js" defer></script>
+    <script src="../Java-script/common.js" defer></script>
     <script src="../Java-script/studio.js" defer></script>
 </body>
 </html>

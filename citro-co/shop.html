@@ -8,91 +8,65 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { citrus: "#ff7821", mist: "#f0eeea", sand: "#f5c2a8", ink: "#28231f" },
+                    fontFamily: { serif: ["Cormorant Garamond", "Georgia", "serif"], sans: ["Arial", "sans-serif"] }
+                }
+            }
+        };
+    </script>
     <link rel="stylesheet" href="../css/style.css">
 </head>
-<body class="m-0 overflow-x-hidden px-[clamp(12px,3vw,40px)] py-[clamp(12px,3vw,40px)] bg-[#e8e7e2] text-[#28231f] font-[Arial,sans-serif] max-[600px]:p-3 max-[360px]:p-2">
-    <div class="site-page w-full min-w-0 min-h-[calc(100vh-80px)] border-4 border-[#e8e7e2] bg-white shadow-[0_12px_35px_rgba(40,35,31,0.1)] max-[600px]:border-[3px]">
-        <header class="site-header flex min-h-[84px] items-center justify-between gap-7 px-8 py-4 pl-[39px] max-[1100px]:gap-4 max-[1100px]:px-5 max-[900px]:flex-wrap max-[900px]:px-6 max-[480px]:gap-4 max-[480px]:px-4 max-[480px]:py-[14px] max-[360px]:pl-3 max-[360px]:pr-3">
-            <a class="brand flex shrink-0 items-center gap-[13px] text-inherit no-underline max-[360px]:gap-2" href="index.html" aria-label="Citra and Co.">
-                <span class="brand-mark grid h-[50px] w-[73px] place-items-center bg-[#ff7821] text-lg text-white font-[Georgia,'Times_New_Roman',serif] max-[480px]:h-[42px] max-[480px]:w-14 max-[360px]:w-[50px]">C&amp;</span>
-                <span class="brand-name text-[#28231f] text-[15px] leading-[1.4] tracking-[3px] font-[Georgia,'Times_New_Roman',serif] max-[480px]:text-[13px]">CITRA<br><span class="text-[#ff7821]">&amp; CO.</span></span>
-            </a>
-            <nav class="primary-navigation mx-auto flex items-center justify-center gap-[clamp(18px,2.35vw,33px)] max-[1100px]:gap-[clamp(10px,1.4vw,16px)] max-[900px]:order-3 max-[900px]:w-full max-[900px]:justify-start max-[900px]:overflow-x-auto max-[900px]:pb-1" aria-label="Main navigation">
-                <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="index.html">Home</a>
-                <a class="active whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#28231f] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="shop.html" aria-current="page">Shop</a>
-                <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="index.html#collections">Collections</a>
-                <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="index.html#journal-story">Journal</a>
-                <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="studio.html">Studio</a>
-                <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="index.html#about">About</a>
-                <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="mailto:hello@citraandco.com">Contact</a>
+<body class="m-0 overflow-x-hidden px-[clamp(12px,3vw,40px)] py-[clamp(12px,3vw,40px)] bg-[#e8e7e2] text-ink font-sans">
+    <div class="site-page">
+        <header class="site-header">
+            <a class="brand" href="index.html" aria-label="Citra and Co."><span class="brand-mark">C&amp;</span><span class="brand-name">CITRA<br><span>&amp; CO.</span></span></a>
+            <nav class="primary-navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a><a class="active" href="shop.html" aria-current="page">Shop</a>
+                <a href="index.html#collections">Collections</a><a href="index.html#journal-story">Journal</a>
+                <a href="studio.html">Studio</a><a href="index.html#about">About</a>
             </nav>
-            <div class="header-actions flex shrink-0 items-center gap-5 max-[1100px]:gap-3 max-[480px]:order-2 max-[480px]:w-full max-[480px]:justify-end max-[360px]:justify-between">
-                <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline max-[1100px]:text-[10px] max-[1100px]:tracking-[1px]" href="index.html#signin">Sign in</a>
-                <a class="bag-link inline-flex min-h-9 items-center gap-[10px] rounded-[20px] border border-[#ff7821] px-[13px] text-xs uppercase tracking-[1.8px] text-[#ff7821] no-underline max-[1100px]:gap-[7px] max-[1100px]:px-[10px] max-[480px]:min-h-8 max-[480px]:gap-[6px] max-[480px]:px-[9px] max-[480px]:text-[10px] max-[480px]:tracking-[1px]" href="#bag" aria-label="Shopping bag, 0 items">
-                    <span class="bag-indicator h-[14px] w-[14px] rounded-full bg-[#ff7821] max-[480px]:h-[11px] max-[480px]:w-[11px]"></span>Bag (<span data-bag-count>0</span>)
-                </a>
+            <div class="header-actions">
+                <a class="whitespace-nowrap text-xs uppercase tracking-[1.8px] text-[#77716d] no-underline" href="index.html#signin">Sign in</a>
+                <button type="button" class="bag-link" aria-label="Shopping bag, 0 items"><span class="bag-indicator"></span>Bag (<span data-bag-count>0</span>)</button>
             </div>
         </header>
-        <main class="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-4">
-            <h1 class="page-title mx-10 mt-[57px] text-[clamp(32px,3.2vw,42px)] font-normal uppercase leading-[1.35] tracking-[2.5px] text-[#28231f] font-[Georgia,'Times_New_Roman',serif] max-[900px]:mx-6 max-[900px]:mt-12 max-[600px]:text-[clamp(28px,9vw,36px)] max-[480px]:mx-4 max-[480px]:mt-10 max-[480px]:tracking-[1.5px] max-[360px]:mx-3 max-[360px]:mt-8 max-[360px]:text-[26px]" id="home">Shop our collection<span class="block text-[#ff7821]">Objects for slower living</span></h1>
-            <section class="bg-[#f0eeea] px-10 py-8 max-[600px]:px-4" aria-label="Shop products">
-                <div class="mb-7 flex flex-wrap items-end justify-between gap-4">
-                    <div>
-                        <p class="mb-2 text-[12px] uppercase tracking-[3px] text-[#ff7821]">Handmade in small batches</p>
-                        <h2 class="m-0 font-[Georgia,'Times_New_Roman',serif] text-xl font-normal uppercase tracking-[2px]">A few studio favourites</h2>
-                    </div>
-                    <p class="m-0 text-sm text-[#8d8782]">Thoughtful objects for everyday rituals.</p>
-                </div>
-                <p class="mb-5 min-h-5 text-sm text-[#65794b]" data-shop-status role="status" aria-live="polite"></p>
-                <div class="grid grid-cols-3 gap-5 max-[900px]:grid-cols-2 max-[600px]:grid-cols-1">
-                    <article class="rounded-lg border border-[#dfe3e4] bg-white p-5 shadow-[0_10px_24px_rgba(40,35,31,0.08)]">
-                        <div class="mb-5 grid h-44 place-items-center rounded bg-[#edf2f2]">
-                            <span class="h-24 w-20 rounded-[45%_45%_48%_48%] bg-gradient-to-br from-[#dca674] via-[#c7874e] to-[#b9773d] shadow-lg" aria-hidden="true"></span>
-                        </div>
-                        <p class="mb-2 text-[11px] uppercase tracking-[2px] text-[#ff7821]">Studio pick</p>
-                        <h2 class="mb-2 font-[Georgia,'Times_New_Roman',serif] text-lg font-normal uppercase tracking-[1px]">Amber bud vase</h2>
-                        <p class="mb-5 text-sm leading-relaxed text-[#77716d]">Hand-glazed stoneware, perfect for a single stem or dried grass.</p>
-                        <div class="flex items-center justify-between">
-                            <strong class="font-[Georgia,'Times_New_Roman',serif] text-xl font-normal text-[#28231f]">$48</strong>
-                            <button class="studio-add-button min-h-9 px-4" type="button" data-bag-add data-bag-id="amber-bud-vase" data-bag-name="Amber bud vase" data-bag-price="48">Add to bag</button>
-                        </div>
-                    </article>
-                    <article class="rounded-lg border border-[#dfe3e4] bg-white p-5 shadow-[0_10px_24px_rgba(40,35,31,0.08)]">
-                        <div class="mb-5 grid h-44 place-items-center rounded bg-[#f7f7f7]">
-                            <span class="h-20 w-28 rounded-b-full bg-gradient-to-b from-white to-[#e4e1de] shadow-lg" aria-hidden="true"></span>
-                        </div>
-                        <p class="mb-2 text-[11px] uppercase tracking-[2px] text-[#ff7821]">Small rituals</p>
-                        <h2 class="mb-2 font-[Georgia,'Times_New_Roman',serif] text-lg font-normal uppercase tracking-[1px]">Hand-thrown dish</h2>
-                        <p class="mb-5 text-sm leading-relaxed text-[#77716d]">A softly glazed catch-all for jewellery, keys and little keepsakes.</p>
-                        <div class="flex items-center justify-between">
-                            <strong class="font-[Georgia,'Times_New_Roman',serif] text-xl font-normal text-[#28231f]">$32</strong>
-                            <button class="studio-add-button min-h-9 px-4" type="button" data-bag-add data-bag-id="hand-thrown-dish" data-bag-name="Hand-thrown dish" data-bag-price="32">Add to bag</button>
-                        </div>
-                    </article>
-                    <article class="rounded-lg border border-[#dfe3e4] bg-white p-5 shadow-[0_10px_24px_rgba(40,35,31,0.08)]">
-                        <div class="mb-5 grid h-44 place-items-center rounded bg-[#f0eeea]">
-                            <span class="h-20 w-20 rounded-full bg-gradient-to-br from-[#ffb25c] via-[#f27b1c] to-[#db6715] shadow-lg" aria-hidden="true"></span>
-                        </div>
-                        <p class="mb-2 text-[11px] uppercase tracking-[2px] text-[#ff7821]">Morning set</p>
-                        <h2 class="mb-2 font-[Georgia,'Times_New_Roman',serif] text-lg font-normal uppercase tracking-[1px]">Citrus table set</h2>
-                        <p class="mb-5 text-sm leading-relaxed text-[#77716d]">A considered set of handmade pieces for slow mornings at home.</p>
-                        <div class="flex items-center justify-between">
-                            <strong class="font-[Georgia,'Times_New_Roman',serif] text-xl font-normal text-[#28231f]">$96</strong>
-                            <button class="studio-add-button min-h-9 px-4" type="button" data-bag-add data-bag-id="citrus-table-set" data-bag-name="Citrus table set" data-bag-price="96">Add to bag</button>
-                        </div>
-                    </article>
-                </div>
+        <main>
+            <section class="shop-hero">
+                <div class="shop-hero-copy"><p class="shop-breadcrumb">HOME / SHOP</p><h1>THE SHOP<br><span>MADE BY HAND</span></h1><p>Vases, tableware, candles and dried botanicals — every piece is made in small batches in our Kandy studio.</p><b>● &nbsp; FREE SHIPPING OVER $80</b></div>
+                <div class="shop-hero-art" aria-hidden="true"><span class="hero-orange-slice"></span><span class="hero-vase"></span><span class="hero-branch"></span><span class="hero-fruit"></span></div>
             </section>
+            <section class="shop-tools" aria-label="Shop filters">
+                <div class="category-row" data-category-row></div>
+                <div class="filter-row">
+                    <label>MAX PRICE <input type="range" id="max-price" min="10" max="100" value="100"><output id="max-price-output">$100</output></label>
+                    <label class="shop-search"><span class="sr-only">Search products</span><input type="search" id="shop-search" placeholder="Search vases, candles..."></label>
+                    <label>SORT <select id="shop-sort"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="rating">Rating</option><option value="name">Name</option></select></label>
+                </div>
+                <div class="result-row"><label><input type="checkbox" id="wishlist-only"> WISHLIST ONLY</label><p><span data-result-count>12 of 12 pieces</span></p></div>
+            </section>
+            <section class="product-grid" data-product-grid aria-label="Products"></section>
         </main>
-        <hr class="mx-3 my-0 border-0 border-t border-[#e8e7e2]">
-        <footer class="site-footer mt-0 flex min-h-[52px] items-center justify-between gap-5 bg-white px-[clamp(20px,3vw,40px)] py-[14px] text-[11px] uppercase tracking-[2px] text-[#aaa5a1] max-[480px]:flex-col max-[480px]:items-start max-[480px]:gap-3 max-[480px]:text-[10px] max-[480px]:tracking-[1.5px]">
-            <p>© 2026 CITRA &amp; CO. — HANDMADE WITH WARMTH</p>
-            <div class="site-footer-links flex gap-[30px] max-[480px]:flex-wrap max-[480px]:gap-5" aria-label="Social and privacy links">
-                <span>Instagram</span><span>Pinterest</span><span>Privacy</span>
-            </div>
-        </footer>
+        <footer class="site-footer"><p>© 2026 CITRA &amp; CO. — HANDMADE WITH WARMTH</p><div class="site-footer-links"><span>Shop</span><span>Studio</span><span>Instagram</span><span>Privacy</span></div></footer>
     </div>
-    <script src="../Java-script/home.js" defer></script>
+    <div class="quick-view" data-quick-view aria-hidden="true">
+        <div class="quick-view-backdrop" data-quick-close></div>
+        <section class="quick-view-dialog" role="dialog" aria-modal="true" aria-labelledby="quick-title">
+            <button type="button" class="quick-close" data-quick-close aria-label="Close quick view">&times;</button>
+            <div class="quick-view-art" data-quick-art></div>
+            <div class="quick-view-copy">
+                <div class="quick-meta"><span data-quick-category></span><span data-quick-rating></span></div>
+                <h2 id="quick-title" data-quick-name></h2><strong class="quick-price" data-quick-price></strong>
+                <p data-quick-description></p>
+                <div class="quick-specs"><div><b>SIZE</b><span data-quick-size></span></div><div><b>MATERIAL</b><span data-quick-material></span></div></div>
+                <div class="quick-actions"><div class="quick-quantity"><button type="button" data-quick-minus>−</button><span data-quick-quantity>1</span><button type="button" data-quick-plus>+</button></div><button type="button" class="quick-add" data-quick-add>ADD — $0</button><button type="button" class="quick-wishlist" data-quick-wishlist aria-label="Toggle wishlist">♡</button></div>
+            </div>
+        </section>
+    </div>
+    <script src="../Java-script/common.js" defer></script>
     <script src="../Java-script/shop.js" defer></script>
 </body>
 </html>
