@@ -60,7 +60,9 @@
         function countUp(node) {
             var text = node.textContent;
             var suffix = text.includes("+") ? "+" : "";
+            var usesThousands = text.toLowerCase().includes("k");
             var target = parseInt(text, 10);
+            if (usesThousands) target *= 1000;
             var current = 0;
             var interval = window.setInterval(function () {
                 current += Math.ceil(target / 40);
@@ -68,7 +70,8 @@
                     current = target;
                     window.clearInterval(interval);
                 }
-                node.textContent = current + suffix;
+                var displayed = usesThousands ? Math.floor(current / 1000) + "k" : current;
+                node.textContent = displayed + suffix;
             }, 30);
         }
         if ("IntersectionObserver" in window) {
@@ -114,26 +117,21 @@
         var vase = document.querySelector(".amber-bud-vase");
         var productLabel = document.querySelector(".studio-product-label");
         document.querySelectorAll(".vase-swatch").forEach(function (swatch, swatchIndex) {
-            swatch.setAttribute("tabindex", "0");
+            var colors = ["#dca674", "#c7874e", "#9fa58c", "#a7a39a", "#f0a77f"];
             swatch.addEventListener("click", function () {
-                var colors = ["#dca674", "#c7874e", "#9fa58c", "#a7a39a", "#f0a77f"];
                 if (vase) vase.style.background = colors[swatchIndex];
                 if (productLabel) productLabel.textContent = "Finish " + (swatchIndex + 1);
+                document.querySelectorAll(".vase-swatch").forEach(function (item) {
+                    item.setAttribute("aria-pressed", String(item === swatch));
+                });
             });
         });
+        if (vase) vase.style.background = "#dca674";
 
         var details = document.querySelector(".studio-details-button");
         if (details) details.addEventListener("click", function () {
             window.location.href = "shop.html?product=amber-bud-vase";
         });
-
-        var setCard = document.querySelector(".shop-look-card");
-        if (setCard) {
-            setCard.style.cursor = "pointer";
-            setCard.addEventListener("click", function () {
-                if (window.CitraBag) window.CitraBag.add({ id: "morning-set", name: "Morning Set", price: 96 });
-            });
-        }
 
         var visitButton = document.querySelector(".studio-visit-button");
         if (visitButton) visitButton.addEventListener("click", function () { window.location.href = "studio.html"; });

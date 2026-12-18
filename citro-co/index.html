@@ -169,12 +169,15 @@
             </div>
         </section>
 
-        <section class="studio-product-feature grid grid-cols-[55%_45%] max-[900px]:grid-cols-1" aria-labelledby="amber-vase-title">
-            <div class="studio-product-art relative overflow-hidden" aria-hidden="true">
-                <img class="studio-feature-image" src="assets/citrus-fruit-bowl.png" alt="Citrus fruit bowl" width="350" height="200">
+        <section class="grid min-h-[460px] grid-cols-[55%_45%] bg-[#ebf0f0] max-[900px]:min-h-0 max-[900px]:grid-cols-1" aria-labelledby="amber-vase-title">
+            <div class="relative min-h-[460px] overflow-hidden bg-[#ebf0f0] max-[900px]:min-h-[390px] max-[600px]:min-h-[340px]">
+                <img class="h-full w-full object-contain" src="assets/STUDIO%20PICK%20SCENE.png" alt="" width="490" height="163">
+                <span class="absolute left-[14%] top-4 bg-white px-2 py-1 text-[9px] font-bold tracking-[1px] text-[#aaa5a1]">NEW</span>
+                <span class="absolute right-[14%] top-4 bg-white px-2 py-1 text-[9px] font-bold tracking-[1px] text-[#aaa5a1]">$56</span>
+                <button type="button" class="absolute bottom-[14%] left-[6%] inline-flex min-h-[22px] items-center bg-white px-[10px] text-[9px] font-bold uppercase tracking-[1.5px] text-[#ff7821] hover:bg-[#ff7821] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ff7821]" data-bag-add data-bag-id="citrus-fruit-bowl" data-bag-name="Citrus Fruit Bowl" data-bag-price="56">+ Add the bowl</button>
             </div>
 
-            <div class="studio-product-details grid min-w-0 grid-cols-[minmax(0,1fr)_56px] items-center gap-4 pl-0 pr-[clamp(18px,3.5vw,48px)] py-[26px] max-[360px]:grid-cols-1">
+            <div class="grid min-w-0 grid-cols-[minmax(0,1fr)_56px] items-center gap-4 bg-[#ebf0f0] pl-0 pr-[clamp(18px,3.5vw,48px)] py-[26px] max-[900px]:p-[26px] max-[600px]:grid-cols-[minmax(0,1fr)_48px] max-[600px]:gap-[10px] max-[600px]:px-3 max-[600px]:py-[18px] max-[360px]:grid-cols-1">
                 <div class="studio-product-card">
                     <div class="studio-product-heading">
                         <span class="studio-product-label">Studio pick</span>
@@ -190,12 +193,12 @@
                         <button type="button" class="studio-add-button" data-bag-add data-bag-id="amber-bud-vase" data-bag-name="Amber bud vase" data-bag-price="48">Add — $48</button>
                     </div>
                 </div>
-                <div class="vase-swatches" role="list" aria-label="Vase colors">
-                    <span class="vase-swatch vase-swatch-peach" role="listitem" aria-label="Light peach"></span>
-                    <span class="vase-swatch vase-swatch-clay" role="listitem" aria-label="Peach clay"></span>
-                    <span class="vase-swatch vase-swatch-sage" role="listitem" aria-label="Pale sage"></span>
-                    <span class="vase-swatch vase-swatch-stone" role="listitem" aria-label="Warm stone"></span>
-                    <span class="vase-swatch vase-swatch-coral" role="listitem" aria-label="Soft coral"></span>
+                <div class="vase-swatches" role="group" aria-label="Choose a vase finish">
+                    <button type="button" class="vase-swatch vase-swatch-peach appearance-none border-2 border-transparent p-0 cursor-pointer aria-pressed:border-[#ff7821] aria-pressed:shadow-[0_0_0_2px_rgba(255,120,33,0.2)]" aria-label="Light peach" aria-pressed="true"></button>
+                    <button type="button" class="vase-swatch vase-swatch-clay appearance-none border-2 border-transparent p-0 cursor-pointer aria-pressed:border-[#ff7821] aria-pressed:shadow-[0_0_0_2px_rgba(255,120,33,0.2)]" aria-label="Peach clay" aria-pressed="false"></button>
+                    <button type="button" class="vase-swatch vase-swatch-sage appearance-none border-2 border-transparent p-0 cursor-pointer aria-pressed:border-[#ff7821] aria-pressed:shadow-[0_0_0_2px_rgba(255,120,33,0.2)]" aria-label="Pale sage" aria-pressed="false"></button>
+                    <button type="button" class="vase-swatch vase-swatch-stone appearance-none border-2 border-transparent p-0 cursor-pointer aria-pressed:border-[#ff7821] aria-pressed:shadow-[0_0_0_2px_rgba(255,120,33,0.2)]" aria-label="Warm stone" aria-pressed="false"></button>
+                    <button type="button" class="vase-swatch vase-swatch-coral appearance-none border-2 border-transparent p-0 cursor-pointer aria-pressed:border-[#ff7821] aria-pressed:shadow-[0_0_0_2px_rgba(255,120,33,0.2)]" aria-label="Soft coral" aria-pressed="false"></button>
                 </div>
             </div>
         </section>
@@ -230,8 +233,9 @@
                         <strong>$96</strong>
                     </div>
                     <div class="morning-set-art" aria-hidden="true">
-                        <img src="assets/morning-set.png" alt="" width="350" height="200">
+                        <img src="assets/MORNING%20SET.png" alt="" width="350" height="200">
                     </div>
+                    <button type="button" class="mt-3 min-h-8 w-full bg-[#ffe4d2] px-3 text-[9px] font-bold uppercase tracking-[1.5px] text-[#ff7821] hover:bg-[#ff7821] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ff7821]" data-bag-add data-bag-id="morning-set" data-bag-name="Morning set" data-bag-price="96">Add set to bag</button>
                 </div>
             </aside>
         </section>
