@@ -20,33 +20,31 @@
         var today = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
         dateInput.min = today;
 
-        var hours = document.querySelector(".opening-hours");
         var note = document.querySelector("[data-hours-note]");
         var statusBadge = document.querySelector("[data-hours-status]");
+        var statusLabel = document.querySelector("[data-hours-status-text]");
         var day = now.getDay();
         var openDay = day === 0 || day >= 4;
         var hour = now.getHours();
+        var isOpen = openDay && hour >= 10 && hour < 18;
         var statusText = "CLOSED";
-        hours.querySelectorAll(".opening-hours-day").forEach(function (row) {
-            var dt = row.querySelector("dt");
-            var dtDay = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"].indexOf(dt.textContent);
-            if (dtDay === day) row.classList.add("today");
+        document.querySelectorAll("[data-day-index]").forEach(function (weekday) {
+            var isToday = Number(weekday.dataset.dayIndex) === day;
+            weekday.dataset.today = String(isToday);
+            weekday.nextElementSibling.dataset.today = String(isToday);
+            weekday.querySelector("[data-today-label]").classList.toggle("hidden", !isToday);
         });
-        if (openDay && hour >= 10 && hour < 18) {
+        if (isOpen) {
             statusText = hour >= 17 ? "CLOSING SOON" : "OPEN NOW";
-            statusBadge.classList.remove("closed-badge");
-            statusBadge.classList.add("open-badge");
-            statusBadge.querySelector("[data-hours-status-text]").textContent = statusText;
             note.textContent = "Closes at 6pm";
         } else {
             var next = (day + 1) % 7;
             while (next === 1 || next === 2 || next === 3) next = (next + 1) % 7;
             var names = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
-            statusBadge.classList.remove("open-badge");
-            statusBadge.classList.add("closed-badge");
-            statusBadge.querySelector("[data-hours-status-text]").textContent = statusText;
             note.textContent = "Opens " + names[next] + " at 10am";
         }
+        statusBadge.dataset.state = isOpen ? "open" : "closed";
+        statusLabel.textContent = statusText;
 
         function updateTimeOptions() {
             Array.from(timeInput.options).slice(1).forEach(function (option) {
