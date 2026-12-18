@@ -1849,24 +1849,29 @@
 .quick-wishlist { border:1px solid #eeeae6; background:#fff; color:#ff7821; font-size:18px; cursor:pointer; }
 
 /* Studio */
-.studio-hero { min-height:300px; display:grid; grid-template-columns:58% 42%; border-top:1px solid #eeeae6; background:#fff; padding:38px 50px; }
+.studio-hero { min-height:300px; display:grid; grid-template-columns:58% 42%; border-top:1px solid #eeeae6; background:#f2f0eb; padding:38px 50px; }
 .studio-hero > div > p { color:#aaa5a1; font-size:11px; letter-spacing:2px; }
 .studio-hero h1 { margin:18px 0; font:38px Georgia,serif; line-height:1.25; letter-spacing:2px; }
 .studio-hero h1 span { color:#ff7821; }
 .studio-hero h2 { max-width:560px; color:#77716d; font-size:13px; line-height:1.7; }
-.opening-hours { max-width:430px; justify-self:end; width:100%; border:1px solid #e4e4df; padding:22px 24px; }
+.studio-hero-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+.studio-hero-button { min-height:40px; display:inline-flex; align-items:center; justify-content:center; border:1px solid #ff7821; background:#ff7821; color:#fff; padding:0 20px; font-size:10px; font-weight:700; letter-spacing:1.5px; text-decoration:none; }
+.studio-hero-button-secondary { background:transparent; color:#ff7821; }
+.opening-hours { max-width:430px; justify-self:end; width:100%; border:1px solid #f0eeea; border-radius:6px; background:#fff; box-shadow:0 14px 32px rgba(88,65,45,.12); padding:22px 24px; }
+.opening-hours-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; }
 .opening-hours h2 { margin:0; color:#77716d; font:14px Georgia,serif; letter-spacing:2px; }
-.opening-hours > p { color:#77716d; font-size:10px; }
-.open-badge { color:#6d8c63; }.closed-badge { color:#ff7821; }
-.opening-hours dl { display:grid; grid-template-columns:1fr auto; gap:9px; margin:16px 0; color:#77716d; font-size:11px; }
-.opening-hours dl dt.today { color:#ff7821; font-weight:bold; }
-.opening-hours dl dt.today:after { content:" TODAY"; font-size:8px; }
-.opening-hours dl dt,.opening-hours dl dd { margin:0; }
-.opening-hours dl dd { text-align:right; }
+.opening-hours-heading > span { flex-shrink:0; }
+.opening-hours > p { margin:7px 0 16px; color:#77716d; font-size:10px; }
+.open-badge { background:#edf4e9; color:#6d8c63; }.closed-badge { background:#fff1e7; color:#ff7821; }
+.opening-hours dl { display:flex; flex-direction:column; gap:4px; margin:16px 0; color:#77716d; font-size:11px; }
+.opening-hours-day dt,.opening-hours-day dd { margin:0; }
+.opening-hours-day.today { background:#fff1e7; color:#ff7821; font-weight:700; }
+.opening-hours-day.today dt::after { content:" TODAY"; font-size:8px; }
+.opening-hours small { display:block; color:#aaa5a1; line-height:1.6; }.opening-hours small b { color:#ff7821; }
 .opening-hours small { color:#aaa5a1; }.opening-hours small b { color:#ff7821; }
 .experience-section { border-top:1px solid #eeeae6; padding:28px 50px 38px; }
 .experience-heading { display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid #eeeae6; margin-bottom:20px; }
-.experience-heading h2 { font:17px Georgia,serif; letter-spacing:2px; }.experience-heading p { color:#aaa5a1; font-size:9px; letter-spacing:1.5px; }
+.experience-heading h2 { color:#fff; font:17px Georgia,serif; letter-spacing:2px; }.experience-heading h2 span { display:inline-block; padding:4px 7px; background:#171513; }.experience-heading h2 span:last-child { background:#ff7821; }.experience-heading p { color:#aaa5a1; font-size:9px; letter-spacing:1.5px; }
 .experience-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
 .experience-card { min-height:145px; text-align:left; border:1px solid #e4e4df; background:#fff; padding:18px 22px; color:#77716d; cursor:pointer; transition:box-shadow .2s ease, transform .2s ease; }
 .experience-card:hover,.experience-card:focus-visible { box-shadow:0 10px 24px rgba(255,120,33,.22); transform:translateY(-2px); }

@@ -22,22 +22,30 @@
 
         var hours = document.querySelector(".opening-hours");
         var note = document.querySelector("[data-hours-note]");
+        var statusBadge = document.querySelector("[data-hours-status]");
         var day = now.getDay();
         var openDay = day === 0 || day >= 4;
         var hour = now.getHours();
         var statusText = "CLOSED";
-        hours.querySelectorAll("dl dt").forEach(function (dt) {
+        hours.querySelectorAll(".opening-hours-day").forEach(function (row) {
+            var dt = row.querySelector("dt");
             var dtDay = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"].indexOf(dt.textContent);
-            if (dtDay === day) dt.classList.add("today");
+            if (dtDay === day) row.classList.add("today");
         });
         if (openDay && hour >= 10 && hour < 18) {
             statusText = hour >= 17 ? "CLOSING SOON" : "OPEN NOW";
-            note.innerHTML = '<span class="open-badge">' + statusText + '</span> · closes at 6pm';
+            statusBadge.classList.remove("closed-badge");
+            statusBadge.classList.add("open-badge");
+            statusBadge.querySelector("[data-hours-status-text]").textContent = statusText;
+            note.textContent = "Closes at 6pm";
         } else {
             var next = (day + 1) % 7;
             while (next === 1 || next === 2 || next === 3) next = (next + 1) % 7;
             var names = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
-            note.innerHTML = '<span class="closed-badge">CLOSED</span> · next opening ' + names[next] + " 10am";
+            statusBadge.classList.remove("open-badge");
+            statusBadge.classList.add("closed-badge");
+            statusBadge.querySelector("[data-hours-status-text]").textContent = statusText;
+            note.textContent = "Opens " + names[next] + " at 10am";
         }
 
         function updateTimeOptions() {
